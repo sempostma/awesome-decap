@@ -128,6 +128,7 @@ Legacy `netlify-cms-widget-*` packages may need small changes to register with D
 - [netlify-cms-widget-colorpicker](https://github.com/felixboet/netlify-cms-widget-colorpicker) - Color picker supporting HEX, RGBA and named colors.
 - [netlify-cms-widgets](https://github.com/d4rekanguok/netlify-cms-widgets) - Collection of custom widgets. (archived)
 - [netlify-cms-widget-starter](https://github.com/netlify/netlify-cms-widget-starter) - Original widget boilerplate. (archived)
+- [decap-cms-editor-component-plandalf](https://github.com/plandalf/decap-cms-editor-component-plandalf) - Editor components for adding a Plandalf buy button, inline checkout or countdown timer to a Markdown body.
 
 ## Tooling
 
